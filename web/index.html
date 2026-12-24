@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+  <meta charset="utf-8">
+  <title>Nida, help at home and on the road in Dubai</title>
+  <meta name="description" content="Say what is wrong: Nida names the price, books the visit and shows you the van on the map. In English or Arabic, day and night. A demo of a made-up company.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FFF8F1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#11153A" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nida, help at home and on the road in Dubai">
+  <meta property="og:description" content="Say what is wrong: Nida names the price, books the visit and shows you the van on the map.">
+  <meta property="og:image" content="preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.png" sizes="48x48" type="image/png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.json">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Nida">
+  <!-- Fetched beside the engine instead of after it. -->
+  <link rel="preload" href="assets/assets/fonts/AlanSans.ttf" as="fetch" crossorigin>
+  <link rel="preload" href="assets/assets/map/dubai.bin" as="fetch" crossorigin>
+  <style>
+    :root { --land: #fff8f1; --ink: #171c4a; --sun: #fa5b24; color-scheme: light; }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-look=morning]) { --land: #11153a; --ink: #f5f2ff; --sun: #ff7d4b; color-scheme: dark; }
+    }
+    :root[data-look=evening] { --land: #11153a; --ink: #f5f2ff; --sun: #ff7d4b; color-scheme: dark; }
+    html, body { margin: 0; height: 100%; background: var(--land); }
+    /* The engine counts from the left when it lays out the elements for screen readers. In a page from right to left they would all lie beside their
+       buttons. */
+    flutter-view { direction: ltr; }
+    #splash {
+      position: fixed; inset: 0; z-index: 1; display: grid; place-content: center; justify-items: center;
+      background: var(--land); color: var(--ink); font: 17px/1.5 system-ui, sans-serif; text-align: center;
+      transition: opacity .26s ease-out;
+    }
+    #splash.gone { opacity: 0; pointer-events: none; }
+    #splash circle { transform-origin: 14px 9.5px; animation: roll 1.1s cubic-bezier(.37, 0, .63, 1) infinite alternate; }
+    #splash.failed circle { animation: none; opacity: 0; }
+    #splash p { margin: 20px 24px 16px; max-width: 30ch; }
+    #splash button {
+      font: 700 16px/1 system-ui, sans-serif; padding: 16px 24px; border: 0; border-radius: 99px;
+      background: var(--ink); color: var(--land); cursor: pointer;
+    }
+    @keyframes roll { from { transform: rotate(64deg); } to { transform: rotate(-64deg); } }
+    @media (prefers-reduced-motion: reduce) {
+      #splash { transition: none; }
+      #splash circle { animation: none; }
+    }
+  </style>
+  <script src="start.js"></script>
+</head>
+<body>
+  <div id="splash">
+    <svg width="72" height="72" viewBox="0 0 28 28" fill="none" role="img" aria-label="Nida">
+      <path d="M2.8 9.5a11.2 11.2 0 0 0 22.4 0" stroke="var(--ink)" stroke-width="3.4" stroke-linecap="round"/>
+      <circle cx="14" cy="15.2" r="3.3" fill="var(--sun)"/>
+    </svg>
+    <noscript><p>Nida runs in the browser and needs JavaScript.</p></noscript>
+  </div>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- From Android 12 on the system shows the first picture itself -->
+    <style name="LaunchTheme" parent="@android:style/Theme.Light.NoTitleBar">
+        <item name="android:windowSplashScreenBackground">@color/land</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/letter</item>
+        <item name="android:windowBackground">@color/land</item>
+    </style>
+</resources>

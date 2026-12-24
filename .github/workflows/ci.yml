@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  app:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      # The exact version: the names of the files in web/fonts belong to it.
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.50.4
+          cache: true
+      - run: flutter pub get --enforce-lockfile
+      - name: Format
+        run: dart format --output=none --set-exit-if-changed lib test tool
+      - name: Analyzer
+        run: flutter analyze --no-pub
+      - name: Tests
+        run: flutter test --no-pub
+      - name: Web build
+        run: flutter build web --no-pub --release --wasm --no-web-resources-cdn
+      - name: Size of the first page
+        run: dart run tool/first_page.dart

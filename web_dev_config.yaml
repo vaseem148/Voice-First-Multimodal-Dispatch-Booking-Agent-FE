@@ -1,0 +1,6 @@
+# For `flutter run -d chrome`: the page on port 3019, everything under /api answered by the API on this computer.
+server:
+  port: 3019
+  proxy:
+    - prefix: /api/
+      target: http://127.0.0.1:4019/

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Morning: the land of the coast, and the letter in ink -->
+    <color name="land">#FFF8F1</color>
+    <color name="letter">#171C4A</color>
+    <!-- The tile of the icon, the same at all hours -->
+    <color name="tile">#171C4A</color>
+</resources>

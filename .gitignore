@@ -1,0 +1,31 @@
+# Dart and Flutter
+/.dart_tool/
+/build/
+/coverage/
+/.flutter-plugins-dependencies
+/.pub-cache/
+/.widget_preview/
+/ios/Flutter/.last_build_id
+app.*.symbols
+app.*.map.json
+
+# Written by `flutter pub get`
+/lib/l10n/gen/
+
+# Editors and systems
+/.idea/
+/.vscode/
+*.iml
+.DS_Store
+*.swp
+
+# Pictures and films of the drive
+/drive/out/
+
+# Never in the repository
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+/android/key.properties

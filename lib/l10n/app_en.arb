@@ -1,0 +1,2247 @@
+{
+  "@@locale": "en",
+  "appName": "Nida",
+  "@appName": {
+    "description": "Everywhere"
+  },
+  "appTitle": "Nida, help at home and on the road in Dubai",
+  "otherLanguage": "العربية",
+  "otherLanguageHint": "Show this page in Arabic",
+  "tryAgain": "Try again",
+  "close": "Close",
+  "back": "Back",
+  "save": "Save",
+  "saved": "Saved",
+  "edit": "Change",
+  "remove": "Remove",
+  "copy": "Copy",
+  "copied": "Copied",
+  "search": "Search",
+  "showMore": "Show more",
+  "showAsTable": "Show as table",
+  "showAsChart": "Show as chart",
+  "loading": "Loading",
+  "menu": "Menu",
+  "more": "More",
+  "call": "Call",
+  "callPerson": "Call {name}",
+  "@callPerson": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "optional": "optional",
+  "clearFilters": "Clear filters",
+  "nothingMatches": "Nothing matches “{text}”",
+  "@nothingMatches": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "mapSource": "© OpenStreetMap contributors",
+  "passwordShow": "Show",
+  "passwordHide": "Hide",
+  "themeMorning": "Morning",
+  "@themeMorning": {
+    "description": "Look and language"
+  },
+  "themeEvening": "Evening",
+  "themeDevice": "Like the device",
+  "themeToMorning": "Change to the morning colours",
+  "themeToEvening": "Change to the evening colours",
+  "today": "Today",
+  "@today": {
+    "description": "Dates, times, numbers"
+  },
+  "tomorrow": "Tomorrow",
+  "yesterday": "Yesterday",
+  "todayInSentence": "today",
+  "tomorrowInSentence": "tomorrow",
+  "yesterdayInSentence": "yesterday",
+  "money": "AED {amount}",
+  "@money": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "moneyInSentence": "{count, plural, one{{amount} dirham} other{{amount} dirhams}}",
+  "@moneyInSentence": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "minutes": "{count, plural, one{{number} minute} other{{number} minutes}}",
+  "@minutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "minutesCaption": "{count, plural, one{minute} other{minutes}}",
+  "@minutesCaption": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "minutesShort": "min",
+  "seconds": "{count, plural, one{{number} second} other{{number} seconds}}",
+  "@seconds": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "secondsShort": "s",
+  "hours": "{count, plural, one{{number} hour} other{{number} hours}}",
+  "@hours": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "hoursAndMinutes": "{hours} h {minutes} min",
+  "@hoursAndMinutes": {
+    "placeholders": {
+      "hours": {
+        "type": "String"
+      },
+      "minutes": {
+        "type": "String"
+      }
+    }
+  },
+  "days": "{count, plural, one{{number} day} other{{number} days}}",
+  "@days": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "kilometres": "{number} km",
+  "@kilometres": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "metres": "{number} m",
+  "@metres": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "ago": "{time} ago",
+  "@ago": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "justNow": "just now",
+  "timeRange": "{from} to {to}",
+  "@timeRange": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "between": "between {from} and {to}",
+  "@between": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "two": "{first}, {second}",
+  "@two": {
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "second": {
+        "type": "String"
+      }
+    }
+  },
+  "navTalk": "Talk",
+  "@navTalk": {
+    "description": "Frames and pages"
+  },
+  "navBookings": "Bookings",
+  "navServices": "Services",
+  "navBoard": "Board",
+  "navPlan": "Plan",
+  "navTalks": "Talks",
+  "navJobs": "Bookings",
+  "navUnits": "Units",
+  "navFigures": "Figures",
+  "navPrices": "Prices",
+  "navPeople": "People",
+  "navActivity": "Activity",
+  "navMap": "Map",
+  "navPromises": "Promises",
+  "navSimulator": "WhatsApp simulator",
+  "navMyDay": "My day",
+  "settingsTitle": "Settings",
+  "signOut": "Sign out",
+  "aboutDemo": "About this demo",
+  "aboutDemoStreets": "The company, its people and their visits are made up, and nobody will come to your door. The city and its streets are real.",
+  "aboutDemoOthers": "The dispatcher and the technicians of this demo see at once what you book. Open a private window next to this one and try it as one of them.",
+  "talkToNida": "Talk to Nida",
+  "nobodyAnswers": "Nobody answers here",
+  "nobodyAnswersText": "This address does not lead to a page.",
+  "toTheStart": "To the start",
+  "toMyStart": "To my start page",
+  "wrongRoleCustomer": "This page is for customers",
+  "wrongRoleTechnician": "This page is for technicians",
+  "wrongRoleDispatcher": "This page is for dispatchers",
+  "wrongRoleAdmin": "This page is for administrators",
+  "wrongRoleText": "You are signed in as {name}.",
+  "@wrongRoleText": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "offlineLine": "No connection. What you see is from {time}.",
+  "@offlineLine": {
+    "description": "Connection",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "liveLost": "Live connection lost, trying again",
+  "serverWaking": "The free server is waking up. This takes up to a minute, only the first time.",
+  "demoBuilding": "The demo city is being built, about 20 seconds",
+  "sessionEndedTitle": "You have been signed out",
+  "sessionEndedText": "Sign in to go on where you were.",
+  "welcomeTitle": "Call. We are on our way.",
+  "@welcomeTitle": {
+    "description": "Welcome"
+  },
+  "welcomeText": "Home services and roadside help in Dubai, booked by talking: in English or Arabic, day and night.",
+  "welcomeTryAs": "Try it as",
+  "roleCustomer": "Customer",
+  "roleCustomerText": "Talk to Nida and book a visit",
+  "roleTechnician": "Technician",
+  "roleTechnicianText": "Get the next job and drive there",
+  "roleDispatcher": "Dispatcher",
+  "roleDispatcherText": "Watch the city and step in",
+  "roleAdmin": "Administrator",
+  "unitsNow": "{count, plural, one{{number} unit is on duty now} other{{number} units are on duty now}}",
+  "@unitsNow": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "unitsNowFree": "{units}, {free} of them are free",
+  "@unitsNowFree": {
+    "placeholders": {
+      "units": {
+        "type": "String"
+      },
+      "free": {
+        "type": "String"
+      }
+    }
+  },
+  "peopleTalking": "{count, plural, one{{number} person is talking to Nida} other{{number} people are talking to Nida}}",
+  "@peopleTalking": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "notReal": "Nida Home & Road is not a real company. Do not call it in an emergency.",
+  "filmWords": "My AC is not cooling",
+  "filmService": "AC not cooling",
+  "filmPlace": "Business Bay",
+  "emergencyNumbers": "In a real emergency",
+  "filmTry": "Try it yourself",
+  "signIn": "Sign in",
+  "@signIn": {
+    "description": "Signing in"
+  },
+  "newAccount": "New account",
+  "createAccount": "Create the account",
+  "fieldEmail": "E-mail",
+  "fieldPassword": "Password",
+  "fieldName": "Name",
+  "fieldPhone": "Phone",
+  "passwordHelp": "At least 10 characters",
+  "newHere": "New here? Create an account",
+  "haveAccount": "Already have an account? Sign in",
+  "tryDemo": "Try the demo",
+  "signInInstead": "Sign in instead",
+  "tooManyAttempts": "Too many attempts. Try again in {seconds}.",
+  "@tooManyAttempts": {
+    "placeholders": {
+      "seconds": {
+        "type": "String"
+      }
+    }
+  },
+  "voiceIdle": "Tap and speak",
+  "@voiceIdle": {
+    "description": "The voice"
+  },
+  "voiceAnswer": "Tap to answer",
+  "voiceListening": "Listening",
+  "voiceListeningHint": "Listening. Tap to send",
+  "voiceRecording": "Speak, and tap when you have finished",
+  "voiceThinking": "One moment",
+  "voiceSpeaking": "Tap to interrupt",
+  "voiceSecondsLeft": "{seconds} left",
+  "@voiceSecondsLeft": {
+    "placeholders": {
+      "seconds": {
+        "type": "String"
+      }
+    }
+  },
+  "voiceNoBrowser": "This browser cannot listen. Type here, or open Nida in Chrome, Edge or Safari.",
+  "voiceNoDevice": "This device cannot listen. Type here.",
+  "voiceDenied": "Nida may not use the microphone. Allow it in the settings of your browser, or type here.",
+  "voiceDeniedDevice": "Nida may not use the microphone. Allow it in the settings, or type here.",
+  "voiceNothing": "I did not hear anything. Tap and try again.",
+  "voiceNoLanguage": "This device cannot listen in English yet. You can type in English.",
+  "openSettings": "Open the settings",
+  "typeInstead": "Type instead",
+  "speakInstead": "Speak instead",
+  "writeInstead": "Write instead of speaking",
+  "writeHere": "Write here",
+  "send": "Send",
+  "photo": "Photo",
+  "sentPhoto": "A photo",
+  "place": "Place",
+  "sentPlace": "A place on the map",
+  "soundIsOn": "Sound is on",
+  "soundIsOff": "Sound is off",
+  "voiceprint": "{messages}, {own} from the customer",
+  "@voiceprint": {
+    "placeholders": {
+      "messages": {
+        "type": "String"
+      },
+      "own": {
+        "type": "String"
+      }
+    }
+  },
+  "voiceprintPerson": "{messages}, {own} from the customer, {person} from a colleague",
+  "@voiceprintPerson": {
+    "placeholders": {
+      "messages": {
+        "type": "String"
+      },
+      "own": {
+        "type": "String"
+      },
+      "person": {
+        "type": "String"
+      }
+    }
+  },
+  "messageCount": "{count, plural, one{{number} message} other{{number} messages}}",
+  "@messageCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "conversation": "Conversation",
+  "@conversation": {
+    "description": "The conversation"
+  },
+  "missingService": "What?",
+  "missingPlace": "Where?",
+  "missingDestination": "Where to?",
+  "missingWhen": "When?",
+  "notThisBut": "Not {what}, but",
+  "@notThisBut": {
+    "placeholders": {
+      "what": {
+        "type": "String"
+      }
+    }
+  },
+  "messageNotSent": "Not sent. Try again",
+  "personAnswers": "{name} answers you now",
+  "@personAnswers": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "handoverAsked": "A colleague is joining",
+  "handoverJoined": "{name} is answering now",
+  "@handoverJoined": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "handoverLeft": "Nida is answering again",
+  "conversationEnd": "End the conversation",
+  "conversationEndAsk": "The price for {service} is still held. End the conversation?",
+  "@conversationEndAsk": {
+    "placeholders": {
+      "service": {
+        "type": "String"
+      }
+    }
+  },
+  "conversationKeep": "Keep talking",
+  "conversationEnded": "This conversation has ended",
+  "conversationNew": "New conversation",
+  "brainRules": "Answers come from rules, without AI",
+  "brainClaude": "Answers come from Claude",
+  "comingUp": "Coming up",
+  "earlier": "Earlier",
+  "bookAgain": "Book again",
+  "sayBookAgain": "Please book {code} again",
+  "@sayBookAgain": {
+    "description": "Sentences that the app sends in the customer's name. Both brains of the server are tested with exactly these.",
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "sayMove": "Please move my booking {code}",
+  "@sayMove": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "sayQuestion": "I have a question about booking {code}",
+  "@sayQuestion": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "sayPriceAgain": "What does it cost now?",
+  "sayNotThis": "No, something else",
+  "quoteYes": "Yes, book it",
+  "@quoteYes": {
+    "description": "The quote"
+  },
+  "quoteOther": "Another time",
+  "quoteMoveTitle": "New time for {code}",
+  "@quoteMoveTitle": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "quoteMoveYes": "Yes, move it",
+  "quoteHeld": "Held until {time}",
+  "@quoteHeld": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "quoteSecondsLeft": "Held for {time}",
+  "@quoteSecondsLeft": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "quoteExpired": "The price has expired",
+  "quoteAskAgain": "Ask again",
+  "quoteReplaced": "Replaced by a newer price",
+  "withVat": "with VAT",
+  "vatInside": "VAT inside: {amount}",
+  "@vatInside": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "withinTime": "Within {time}",
+  "@withinTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "routeFromTo": "From {from} to {to}",
+  "@routeFromTo": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "linesWorkCallOut": "Work {work}, call-out {callOut}",
+  "@linesWorkCallOut": {
+    "placeholders": {
+      "work": {
+        "type": "String"
+      },
+      "callOut": {
+        "type": "String"
+      }
+    }
+  },
+  "lineWork": "Work",
+  "lineCallOut": "Call-out",
+  "lineDistance": "Distance, {distance}",
+  "@lineDistance": {
+    "placeholders": {
+      "distance": {
+        "type": "String"
+      }
+    }
+  },
+  "lineAfterHours": "Before 8 am or after 8 pm",
+  "lineUrgency": "Urgent, {percent} more",
+  "@lineUrgency": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "lineTotal": "Total",
+  "priceDetails": "What is in the price",
+  "booked": "Booked",
+  "@booked": {
+    "description": "The booking card"
+  },
+  "seeBooking": "See the booking",
+  "follow": "Follow",
+  "calendar": "Calendar",
+  "whoLater": "We tell you who comes as soon as a unit accepts.",
+  "photoTitle": "Send a photo",
+  "@photoTitle": {
+    "description": "A photo and what Nida sees in it"
+  },
+  "photoTake": "Take a photo",
+  "photoChoose": "Choose a photo",
+  "photoDrop": "Drop photos here, or choose them",
+  "photoSend": "{count, plural, one{Send the photo} other{Send {number} photos}}",
+  "@photoSend": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "photoLimit": "At most {number} photos",
+  "@photoLimit": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "photoDenied": "Nida may not use the camera. Choose a photo instead.",
+  "photoRemove": "Remove photo {number}",
+  "@photoRemove": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "photoSending": "Photo {number} is on its way",
+  "@photoSending": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "previousPhoto": "Previous photo",
+  "nextPhoto": "Next photo",
+  "findingUnsure": "I am not sure",
+  "somethingElse": "Something else",
+  "placeTitle": "Where should we come?",
+  "@placeTitle": {
+    "description": "A place"
+  },
+  "placeDestinationTitle": "Where should the car go?",
+  "placeSearch": "Search a community or a landmark",
+  "placeHere": "Where I am",
+  "placeHereDenied": "Nida may not see where you are. Move the map instead.",
+  "placeSend": "Send this place",
+  "placeOutside": "We do not drive there yet",
+  "placeMoveMap": "Move the map until the point stands on the right place",
+  "dangerFire": "Smoke or fire",
+  "@dangerFire": {
+    "description": "Danger"
+  },
+  "dangerGas": "Smell of gas",
+  "dangerMedical": "Somebody is hurt",
+  "dangerCrime": "Danger from a person",
+  "callPolice": "Police {number}",
+  "@callPolice": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "callAmbulance": "Ambulance {number}",
+  "@callAmbulance": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "callCivilDefence": "Civil Defence {number}",
+  "@callCivilDefence": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "everyoneSafe": "Everyone is safe",
+  "stateBooked": "Booked",
+  "@stateBooked": {
+    "description": "States of a booking, for the customer"
+  },
+  "stateOnTheWay": "On the way",
+  "stateHere": "Here",
+  "stateAtWork": "At work",
+  "stateDone": "Done",
+  "stateNotDone": "Not finished",
+  "stateCancelled": "Cancelled",
+  "stateConfirmed": "No unit yet",
+  "@stateConfirmed": {
+    "description": "States of a booking, for the staff"
+  },
+  "stateAssigned": "Offered to a unit",
+  "stateAccepted": "Accepted",
+  "stateArrived": "Arrived",
+  "stateWorking": "Working",
+  "onTheWay": "On the way",
+  "@onTheWay": {
+    "description": "My bookings"
+  },
+  "finished": "Finished",
+  "bookingsEmpty": "Your visits will be here",
+  "bookingsEmptyText": "Tell Nida what is wrong, and she sends somebody.",
+  "trackLooking": "We are looking for the right unit.",
+  "@trackLooking": {
+    "description": "The way to the customer"
+  },
+  "trackPlanned": "{name} comes {day}, {window}.",
+  "@trackPlanned": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "day": {
+        "type": "String"
+      },
+      "window": {
+        "type": "String"
+      }
+    }
+  },
+  "trackLeaving": "{name} is leaving in a moment.",
+  "@trackLeaving": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "trackOnTheWay": "{name} is on the way",
+  "@trackOnTheWay": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "trackArrival": "Arrival {window}",
+  "@trackArrival": {
+    "placeholders": {
+      "window": {
+        "type": "String"
+      }
+    }
+  },
+  "trackOnTheWayArrival": "{name} is on the way. Arrival {window}.",
+  "@trackOnTheWayArrival": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "window": {
+        "type": "String"
+      }
+    }
+  },
+  "trackHere": "{name} is here.",
+  "@trackHere": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "trackWorking": "{name} is working on it, about {time}.",
+  "@trackWorking": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "trackDone": "Done. Thank you for calling.",
+  "trackNotDone": "We could not finish.",
+  "trackCancelled": "This visit is cancelled.",
+  "trackLabel": "{name} is {distance} away and arrives in {time}.",
+  "@trackLabel": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "distance": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "trackLabelNear": "{name} arrives in {time}.",
+  "@trackLabelNear": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "showWay": "Show the way",
+  "trackTab": "{time}, Nida",
+  "@trackTab": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "dialLeft": "Left",
+  "dialHere": "Here",
+  "lastSeen": "Last seen {ago}",
+  "@lastSeen": {
+    "placeholders": {
+      "ago": {
+        "type": "String"
+      }
+    }
+  },
+  "speedUp": "Demo: drive faster",
+  "numberMadeUp": "This is a demo. The number of {name} is made up.",
+  "@numberMadeUp": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "proofTitle": "What was done",
+  "historyBooked": "Booked",
+  "@historyBooked": {
+    "description": "The history of a booking"
+  },
+  "historyOffered": "Offered to {unit}",
+  "@historyOffered": {
+    "placeholders": {
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "historyAccepted": "{name} accepted the job",
+  "@historyAccepted": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "historyReleased": "No longer with {unit}",
+  "@historyReleased": {
+    "placeholders": {
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "historyOnTheWay": "On the way to you",
+  "historyArrives": "Arrives {window}",
+  "@historyArrives": {
+    "placeholders": {
+      "window": {
+        "type": "String"
+      }
+    }
+  },
+  "historyArrived": "Arrived",
+  "historyStarts": "{service} starts, about {time}",
+  "@historyStarts": {
+    "placeholders": {
+      "service": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "historyWorking": "Work has started",
+  "historyDone": "Done",
+  "historyNotDone": "Could not be finished",
+  "historyCancelled": "Cancelled",
+  "historyMoved": "Moved to {day}, {window}",
+  "@historyMoved": {
+    "placeholders": {
+      "day": {
+        "type": "String"
+      },
+      "window": {
+        "type": "String"
+      }
+    }
+  },
+  "historyChanged": "The note was changed",
+  "historySpedUp": "Sped up for the demo",
+  "foundNearest": "The nearest one",
+  "@foundNearest": {
+    "description": "The history of a job on the desk: how a unit was found, and why it lost the job again."
+  },
+  "foundPlan": "From the plan",
+  "foundManual": "Chosen by hand",
+  "timeAway": "{time} away",
+  "@timeAway": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "releasedDeclined": "Declined",
+  "releasedNoAnswer": "Did not answer",
+  "releasedUnitOff": "Taken off duty",
+  "releasedBetterPlan": "Another unit fits better",
+  "releasedByPerson": "Taken away by hand",
+  "releasedBreakdown": "Breakdown",
+  "feeOf": "Fee {amount}",
+  "@feeOf": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "changeTime": "Change the time",
+  "@changeTime": {
+    "description": "Changing a booking"
+  },
+  "addNote": "Add a note",
+  "addressNote": "How to find you",
+  "addressNoteExample": "Gate code, floor, where to park",
+  "noteSaved": "Note saved",
+  "cancel": "Cancel",
+  "cancelVisit": "Cancel the visit",
+  "cancelAsk": "Cancel this visit?",
+  "cancelFree": "It costs nothing.",
+  "cancelFee": "{name} has already left. Cancelling costs {fee}.",
+  "@cancelFee": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "fee": {
+        "type": "String"
+      }
+    }
+  },
+  "cancelLate": "It is less than two hours before the visit. Cancelling costs {fee}.",
+  "@cancelLate": {
+    "placeholders": {
+      "fee": {
+        "type": "String"
+      }
+    }
+  },
+  "cancelWhy": "Why?",
+  "cancelKeep": "Keep it",
+  "cancelDone": "The visit is cancelled",
+  "reasonChangedMind": "I do not need it any more",
+  "@reasonChangedMind": {
+    "description": "Why something ended"
+  },
+  "reasonFoundOther": "I found somebody else",
+  "reasonAbsent": "Nobody was there",
+  "reasonNoAccess": "No access",
+  "reasonParts": "Parts are missing",
+  "reasonUnsafe": "Not safe",
+  "reasonNoCapacity": "Nobody was free",
+  "reasonDuplicate": "Booked twice",
+  "reasonStale": "Given up",
+  "reasonOther": "Something else",
+  "servicesTitle": "Services and prices",
+  "@servicesTitle": {
+    "description": "Services and prices"
+  },
+  "servicesHome": "At home",
+  "servicesRoad": "On the road",
+  "priceFrom": "from {price}",
+  "@priceFrom": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "book": "Book",
+  "priceTitle": "What goes into a price",
+  "priceWork": "The work has a fixed price. You see it before you say yes.",
+  "priceCallOut": "The call-out costs {home} at home and {road} on the road.",
+  "@priceCallOut": {
+    "placeholders": {
+      "home": {
+        "type": "String"
+      },
+      "road": {
+        "type": "String"
+      }
+    }
+  },
+  "priceDistance": "Far away from our vans every further kilometre costs {price}.",
+  "@priceDistance": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "priceAfterHours": "Before 8 am and from 8 pm on {price} are added.",
+  "@priceAfterHours": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "priceUrgency": "When it is busy, urgent visits cost up to {percent} more.",
+  "@priceUrgency": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "priceVat": "All prices include {percent} VAT.",
+  "@priceVat": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "conversationsTitle": "Earlier conversations",
+  "@conversationsTitle": {
+    "description": "Earlier conversations"
+  },
+  "conversationsEmpty": "What you talk about with Nida will be here",
+  "conversationOpen": "Still open",
+  "talkAgain": "Talk about this again",
+  "outcomeBooked": "Booked",
+  "outcomeRescheduled": "Moved",
+  "outcomeCancelled": "Cancelled",
+  "outcomeAnswered": "Answered",
+  "outcomeEmergency": "Emergency",
+  "outcomeAbandoned": "Broken off",
+  "settingsVoice": "Voice",
+  "@settingsVoice": {
+    "description": "Settings"
+  },
+  "settingsSpeaks": "Nida speaks",
+  "settingsSpeaksHelp": "She answers aloud when you spoke, and in writing when you wrote.",
+  "settingsHandsFree": "Hands free",
+  "settingsHandsFreeHelp": "After a question Nida listens by herself.",
+  "settingsSpeed": "Speed",
+  "speedSlow": "Slow",
+  "speedNormal": "Normal",
+  "speedFast": "Fast",
+  "settingsTryVoice": "Listen",
+  "settingsLook": "Look",
+  "settingsLanguage": "Language",
+  "settingsPrivacy": "Privacy",
+  "settingsPrivacyVoice": "Voice is turned into text by your device or browser; Nida stores the text, never the sound.",
+  "settingsLicences": "Licences",
+  "settingsAccount": "Your account",
+  "settingsGuestGone": "It is deleted with everything in it after two days.",
+  "settingsSound": "Sound",
+  "settingsSoundJobs": "A tone when a new job comes",
+  "settingsSoundDesk": "A tone when somebody needs help",
+  "settingsTrial": "Hello, this is Nida. This is how I speak.",
+  "settingsNoVoice": "This device has no voice for this language.",
+  "settingsStopVoice": "Stop",
+  "thisLanguage": "English",
+  "settingsPrivacyChrome": "In Chrome this happens on the servers of Google.",
+  "settingsPrivacyRecorded": "Where your browser cannot do it, a recording goes to our server, becomes text there and is not kept.",
+  "settingsPrivacyKept": "Your conversations, photos and bookings are kept as long as you have an account.",
+  "demoAccount": "This is a demo account",
+  "onDuty": "On duty",
+  "@onDuty": {
+    "description": "The technician"
+  },
+  "offDuty": "Off duty",
+  "offDutyUntil": "Off duty until {time}",
+  "@offDutyUntil": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "offDutyText": "No new jobs come to you now.",
+  "newJob": "New job",
+  "newJobIn": "New job in {place}",
+  "@newJobIn": {
+    "placeholders": {
+      "place": {
+        "type": "String"
+      }
+    }
+  },
+  "beThereBy": "Be there by {time}",
+  "@beThereBy": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "hereSince": "Here since {time}",
+  "@hereSince": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "workingSince": "Working since {time}",
+  "@workingSince": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "timeToAnswer": "Time to answer",
+  "dayBefore": "The day before",
+  "dayAfter": "The next day",
+  "accept": "Accept",
+  "decline": "Decline",
+  "declineWhy": "Why can you not take it?",
+  "declineFar": "Too far away",
+  "declineTools": "The right tools are missing",
+  "declineVan": "Problem with the van",
+  "now": "Now",
+  "whenAfter": "{day} after {time}",
+  "@whenAfter": {
+    "placeholders": {
+      "day": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "whenBefore": "{day} before {time}",
+  "@whenBefore": {
+    "placeholders": {
+      "day": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "afterTime": "After {time}",
+  "@afterTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "beforeTime": "Before {time}",
+  "@beforeTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "laterToday": "Later today",
+  "doneCount": "{number} done",
+  "@doneCount": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "jobsEmpty": "No jobs for today",
+  "jobsEmptyText": "Stay near {place}. A new job rings here.",
+  "@jobsEmptyText": {
+    "placeholders": {
+      "place": {
+        "type": "String"
+      }
+    }
+  },
+  "jobsEmptyDay": "No jobs on this day",
+  "jobGone": "This job went to a colleague",
+  "showJob": "Show",
+  "navigate": "Navigate",
+  "navigateAsk": "Open the navigation?",
+  "mapsTitle": "Which maps do you use?",
+  "mapsGoogle": "Google Maps",
+  "mapsApple": "Apple Maps",
+  "mapsWaze": "Waze",
+  "mapsOther": "Use other maps",
+  "notNow": "Not now",
+  "stepLeave": "I am leaving",
+  "stepLeaveFrom": "From {time}",
+  "@stepLeaveFrom": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "stepArrive": "I am here",
+  "stepStart": "Start working",
+  "stepFinish": "Finish",
+  "finishTitle": "What did you do?",
+  "finishNeed": "A photo or a note is needed",
+  "finishNote": "Note",
+  "finishDone": "Done",
+  "couldNotFinish": "I could not finish",
+  "couldNotFinishText": "The visit ends, and the customer sees the reason.",
+  "cannotGoOn": "I cannot go on",
+  "cannotGoOnText": "The job goes to a colleague. What happened?",
+  "stepsWaiting": "{count, plural, one{Offline: one step waits} other{Offline: {number} steps wait}}",
+  "@stepsWaiting": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "stepsLostTitle": "Some steps are not sent yet",
+  "stepsLostText": "When you sign out now, they are lost.",
+  "staySignedIn": "Stay signed in",
+  "toCollect": "to collect",
+  "toCollectVat": "to collect, with VAT",
+  "customerSaid": "What the customer said",
+  "openJobs": "open jobs",
+  "@openJobs": {
+    "description": "The board"
+  },
+  "atRiskCount": "at risk",
+  "lateCount": "late",
+  "doneToday": "done today",
+  "unitsFree": "units free",
+  "ofTotal": "of {number}",
+  "@ofTotal": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "untilAccepted": "until a unit accepts",
+  "solvedAlone": "solved by Nida alone",
+  "riskOnTime": "On time",
+  "riskAtRisk": "At risk",
+  "riskLate": "Late",
+  "riskNoUnit": "No unit",
+  "gaugeLeft": "{time} in hand",
+  "@gaugeLeft": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "gaugeLate": "{time} late",
+  "@gaugeLate": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "all": "All",
+  "withoutUnit": "Without unit",
+  "talkingNow": "Talking now",
+  "waitingForPerson": "{name}, waiting for a person",
+  "@waitingForPerson": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "colleaguesHere": "{count, plural, one{{number} colleague here} other{{number} colleagues here}}",
+  "@colleaguesHere": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "findUnit": "Find a unit",
+  "whoCanGo": "Who can go",
+  "sendUnit": "Send {unit}",
+  "@sendUnit": {
+    "placeholders": {
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "takeAway": "Take the job away",
+  "openConversation": "Open the conversation",
+  "takeOver": "Take over",
+  "handBack": "Hand back to Nida",
+  "handBackNote": "Note for Nida",
+  "handBackNoteExample": "What was agreed, what she should do next",
+  "nidaAnswers": "Nida is answering",
+  "youAnswerSince": "You are answering since {time}",
+  "@youAnswerSince": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "otherAnswers": "{name} is answering",
+  "@otherAnswers": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "takeFrom": "Take it from {name}",
+  "@takeFrom": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "showOriginals": "Show originals",
+  "speaksEnglish": "Speaks English",
+  "speaksArabic": "Speaks Arabic",
+  "reportedAt": "{what}, reported at {time}",
+  "@reportedAt": {
+    "placeholders": {
+      "what": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "everyoneSafeAsk": "Is everyone safe?",
+  "everyoneSafeText": "Then Nida may book again.",
+  "takeOffDuty": "Take off duty",
+  "backOnDuty": "Back on duty",
+  "until": "Until",
+  "reason": "Reason",
+  "boardEmpty": "No open jobs",
+  "boardEmptyText": "The simulation starts new ones every few minutes.",
+  "alertTone": "Tone for emergencies",
+  "unitFree": "Free",
+  "@unitFree": {
+    "description": "What units do"
+  },
+  "unitOffered": "Asked",
+  "unitDriving": "Driving",
+  "unitAtCustomer": "At work",
+  "unitOff": "Off",
+  "whyOffDuty": "off duty",
+  "whyBusy": "on another job until {time}",
+  "@whyBusy": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "whyBreaks": "then another promise would be late",
+  "kindTechnician": "Technician",
+  "kindRoadVan": "Road van",
+  "kindTowTruck": "Tow truck",
+  "categoryAc": "AC",
+  "@categoryAc": {
+    "description": "Categories and skills"
+  },
+  "categoryPlumbing": "Plumbing",
+  "categoryElectrical": "Electrical",
+  "categoryHandyman": "Handyman",
+  "categoryRoadside": "Roadside",
+  "skillTow": "Towing",
+  "skillBattery": "Battery",
+  "skillTyre": "Tyres",
+  "skillFuel": "Fuel",
+  "skillLockout": "Locked out",
+  "needEmergency": "Somebody may be in danger",
+  "@needEmergency": {
+    "description": "Why a person is needed"
+  },
+  "needAsked": "Wants to talk to a person",
+  "needNotUnderstood": "Nida did not understand twice",
+  "needAgentFailed": "Nida could not answer",
+  "needNoUnit": "Nobody can come",
+  "needDecision": "Needs your decision",
+  "planCalculate": "Calculate a better plan",
+  "@planCalculate": {
+    "description": "The plan"
+  },
+  "planNow": "Now",
+  "planNearest": "Always the nearest",
+  "planThis": "This plan",
+  "planSaves": "This plan saves {time} of driving",
+  "@planSaves": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "planNothing": "The day cannot be planned better",
+  "planChange": "{code} from {from} to {to}, {after} instead of {before}",
+  "@planChange": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      },
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      },
+      "after": {
+        "type": "String"
+      },
+      "before": {
+        "type": "String"
+      }
+    }
+  },
+  "planUse": "{count, plural, one{Use this plan, one change} other{Use this plan, {number} changes}}",
+  "@planUse": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "planInUse": "This plan is in use",
+  "planNoUnitYet": "One job has no unit yet, so there is no time to compare.",
+  "planAgain": "Calculate again",
+  "columnNumber": "Number",
+  "@columnNumber": {
+    "description": "Tables"
+  },
+  "columnState": "State",
+  "columnService": "Service",
+  "columnPlace": "Place",
+  "columnCustomer": "Customer",
+  "columnWhen": "When",
+  "columnUnit": "Unit",
+  "columnPrice": "Price",
+  "columnRisk": "Promise",
+  "columnLanguage": "Language",
+  "columnChannel": "Channel",
+  "columnStarted": "Started",
+  "columnOutcome": "Outcome",
+  "columnSummary": "Summary",
+  "columnName": "Name",
+  "columnKind": "Kind",
+  "columnSkills": "Skills",
+  "columnActivity": "Doing now",
+  "columnJobsToday": "Jobs today",
+  "columnShift": "Shift",
+  "columnRole": "Role",
+  "columnLastSignIn": "Last sign-in",
+  "columnActive": "Active",
+  "columnMinutes": "Minutes",
+  "sortNewest": "Newest",
+  "sortOldest": "Oldest",
+  "sortDue": "Due first",
+  "total": "{number} in total",
+  "@total": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "pageOf": "Page {page} of {pages}",
+  "@pageOf": {
+    "placeholders": {
+      "page": {
+        "type": "String"
+      },
+      "pages": {
+        "type": "String"
+      }
+    }
+  },
+  "pageNext": "Next page",
+  "pagePrevious": "Previous page",
+  "channelApp": "App",
+  "channelWhatsapp": "WhatsApp",
+  "figuresPromise": "Do we keep our promise?",
+  "@figuresPromise": {
+    "description": "Figures"
+  },
+  "figuresPromiseText": "{percent} of the visits began in time",
+  "@figuresPromiseText": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "figuresBetter": "{points} better than the time before",
+  "@figuresBetter": {
+    "placeholders": {
+      "points": {
+        "type": "String"
+      }
+    }
+  },
+  "figuresWorse": "{points} worse than the time before",
+  "@figuresWorse": {
+    "placeholders": {
+      "points": {
+        "type": "String"
+      }
+    }
+  },
+  "figuresSame": "The same as the time before",
+  "figuresPoints": "{count, plural, one{{number} point} other{{number} points}}",
+  "@figuresPoints": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "figuresBefore": "the time before",
+  "figuresEta": "Are our estimates right?",
+  "figuresEtaText": "Half of the vans arrive within {time} of the estimate, {percent} within {limit}.",
+  "@figuresEtaText": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "String"
+      },
+      "limit": {
+        "type": "String"
+      }
+    }
+  },
+  "figuresEarly": "early",
+  "figuresLate": "late",
+  "figuresOnTime": "on time",
+  "figuresAccept": "How fast does somebody accept?",
+  "figuresAlone": "How much does Nida do alone?",
+  "figuresTakeovers": "Taken over by a person",
+  "figuresServices": "What do people call for?",
+  "figuresCases": "{count, plural, one{{number} case} other{{number} cases}}",
+  "@figuresCases": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "figuresFewCases": "only {cases}",
+  "@figuresFewCases": {
+    "placeholders": {
+      "cases": {
+        "type": "String"
+      }
+    }
+  },
+  "lastDays": "{count, plural, one{Last {number} day} other{Last {number} days}}",
+  "@lastDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "simulatorNote": "A simulator. Nida is not connected to Meta or WhatsApp.",
+  "@simulatorNote": {
+    "description": "The simulator"
+  },
+  "simulatorPlace": "Send a place",
+  "simulatorMessages": "What a real connection would exchange",
+  "priceOfWork": "Price of the work",
+  "@priceOfWork": {
+    "description": "Prices, people, activity"
+  },
+  "durationMinutes": "Minutes",
+  "nameEnglish": "Name in English",
+  "nameArabic": "Name in Arabic",
+  "changedMeanwhile": "{name} has just changed this",
+  "@changedMeanwhile": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "useMine": "Use mine",
+  "useTheirs": "Use the other one",
+  "newPerson": "New person",
+  "firstPassword": "First password",
+  "suggestPassword": "Suggest one",
+  "switchOff": "Switch the account off",
+  "switchOn": "Switch the account on",
+  "didUserCreated": "{name} added {subject}",
+  "@didUserCreated": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "subject": {
+        "type": "String"
+      }
+    }
+  },
+  "didRoleChanged": "{name} changed the role of {subject}",
+  "@didRoleChanged": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "subject": {
+        "type": "String"
+      }
+    }
+  },
+  "didUserDisabled": "{name} switched off the account of {subject}",
+  "@didUserDisabled": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "subject": {
+        "type": "String"
+      }
+    }
+  },
+  "didUserEnabled": "{name} switched the account of {subject} on again",
+  "@didUserEnabled": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "subject": {
+        "type": "String"
+      }
+    }
+  },
+  "didServiceChanged": "{name} changed the service {subject}",
+  "@didServiceChanged": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "subject": {
+        "type": "String"
+      }
+    }
+  },
+  "didUnitOff": "{name} took {subject} off duty",
+  "@didUnitOff": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "subject": {
+        "type": "String"
+      }
+    }
+  },
+  "didUnitOn": "{name} put {subject} back on duty",
+  "@didUnitOn": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "subject": {
+        "type": "String"
+      }
+    }
+  },
+  "didUnitAssigned": "{name} gave {subject} a unit",
+  "@didUnitAssigned": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "subject": {
+        "type": "String"
+      }
+    }
+  },
+  "didPlanApplied": "{name} used the plan for {subject}",
+  "@didPlanApplied": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "subject": {
+        "type": "String"
+      }
+    }
+  },
+  "didBookingCancelled": "{name} cancelled {subject}",
+  "@didBookingCancelled": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "subject": {
+        "type": "String"
+      }
+    }
+  },
+  "didStep": "{name} took a step for {subject}",
+  "@didStep": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "subject": {
+        "type": "String"
+      }
+    }
+  },
+  "didTakeOver": "{name} took over the conversation with {subject}",
+  "@didTakeOver": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "subject": {
+        "type": "String"
+      }
+    }
+  },
+  "didHandBack": "{name} handed the conversation with {subject} back to Nida",
+  "@didHandBack": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "subject": {
+        "type": "String"
+      }
+    }
+  },
+  "didClearEmergency": "{name} said that {subject} is safe",
+  "@didClearEmergency": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "subject": {
+        "type": "String"
+      }
+    }
+  },
+  "jobsMoved": "{count, plural, one{One job went to a colleague} other{{number} jobs went to colleagues}}",
+  "@jobsMoved": {
+    "description": "What a change did: after a unit was taken off duty, and in the details of the activity.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "jobsWithoutUnit": "{count, plural, one{One job has no unit now} other{{number} jobs have no unit now}}",
+  "@jobsWithoutUnit": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "beforeAndNow": "{before} before, {now} now",
+  "@beforeAndNow": {
+    "placeholders": {
+      "before": {
+        "type": "String"
+      },
+      "now": {
+        "type": "String"
+      }
+    }
+  },
+  "problemSignedOut": "You have been signed out. Sign in to go on.",
+  "@problemSignedOut": {
+    "description": "Problems, by the code of the server"
+  },
+  "problemWrongCredentials": "E-mail or password is not right.",
+  "problemNotAllowed": "Your account cannot do this.",
+  "problemDemoReadOnly": "Demo accounts stay as they are.",
+  "problemDemoOff": "There is no demo here.",
+  "problemNotFound": "This does not exist any more.",
+  "problemConflict": "Somebody was faster. Here is how it stands now.",
+  "problemWrongState": "This is not possible any more. The visit is now: {state}.",
+  "@problemWrongState": {
+    "placeholders": {
+      "state": {
+        "type": "String"
+      }
+    }
+  },
+  "problemEmailTaken": "There is already an account with this e-mail.",
+  "problemLastAdmin": "There must be at least one administrator.",
+  "problemTooManyOpen": "You already have {number} open conversations.",
+  "@problemTooManyOpen": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "problemConversationClosed": "This conversation has ended. Start a new one.",
+  "problemConversationFull": "This conversation is very long. Start a new one, your bookings stay.",
+  "problemTakenByOther": "{name} is answering already.",
+  "@problemTakenByOther": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "problemFeeChanged": "Cancelling now costs {fee}.",
+  "@problemFeeChanged": {
+    "placeholders": {
+      "fee": {
+        "type": "String"
+      }
+    }
+  },
+  "problemUnitNotFit": "This unit cannot do this job: {why}.",
+  "@problemUnitNotFit": {
+    "placeholders": {
+      "why": {
+        "type": "String"
+      }
+    }
+  },
+  "problemUnitNoSkill": "the skill is missing",
+  "problemUnitInactive": "it is switched off",
+  "problemUnitBusy": "The unit is on {code}.",
+  "@problemUnitBusy": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "problemWouldBreak": "Then {code} would be late.",
+  "@problemWouldBreak": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "problemPlanOutdated": "Something has changed meanwhile. Calculate again.",
+  "problemSpedUp": "This trip was sped up already.",
+  "problemTooLarge": "The file is too large. At most {size}.",
+  "@problemTooLarge": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "problemWrongMedia": "This kind of file does not work. Use JPEG, PNG or WebP.",
+  "problemPhotoUnreadable": "This picture cannot be read. Take a new one.",
+  "problemInvalid": "Something is not right. Look at the marked fields.",
+  "problemTooManyRequests": "That was a lot at once. Try again in {seconds}.",
+  "@problemTooManyRequests": {
+    "placeholders": {
+      "seconds": {
+        "type": "String"
+      }
+    }
+  },
+  "problemSpeech": "Your voice message could not be read. Type it, or speak again.",
+  "problemBusy": "Nida is very busy right now. Trying again.",
+  "problemServer": "Something went wrong on our side. Try again.",
+  "problemNoAnswer": "Nida does not answer. Check your connection.",
+  "fieldMissing": "Fill this in",
+  "@fieldMissing": {
+    "description": "Problems of a field"
+  },
+  "fieldTooShort": "At least {number} characters",
+  "@fieldTooShort": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "fieldTooLong": "At most {number} characters",
+  "@fieldTooLong": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "fieldEmailFormat": "Write it like name@example.com",
+  "fieldPhoneFormat": "Write it like {example}",
+  "@fieldPhoneFormat": {
+    "placeholders": {
+      "example": {
+        "type": "String"
+      }
+    }
+  },
+  "fieldWrong": "This does not fit",
+  "fieldTaken": "This is taken already",
+  "toolOutsideArea": "outside the area",
+  "@toolOutsideArea": {
+    "description": "What a tool of Nida answered, for the staff"
+  },
+  "toolServiceOff": "service is off",
+  "toolNoUnit": "nobody free",
+  "toolSlotTaken": "window just taken",
+  "toolQuoteExpired": "quote expired",
+  "toolQuoteSuperseded": "a newer quote exists",
+  "toolQuoteNotShown": "price was not shown yet",
+  "toolRescheduleLimit": "moved too often",
+  "toolSafetyHold": "held because of danger",
+  "alertToneOff": "Tone for emergencies off",
+  "alertToneOn": "Tone for emergencies on",
+  "arrivesAt": "Arrival {time}",
+  "@arrivesAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "asSoonAsPossible": "As soon as possible",
+  "boardAllWell": "Nothing here",
+  "boardAllWellText": "No job asks for you now.",
+  "boardMap": "Map with {units} units",
+  "@boardMap": {
+    "placeholders": {
+      "units": {
+        "type": "String"
+      }
+    }
+  },
+  "cancelCosts": "What does the customer pay?",
+  "destinationUnknown": "Destination not known yet",
+  "placeUnknown": "Place not known yet",
+  "serviceUnknown": "Service not known yet",
+  "done": "done",
+  "@done": {
+    "description": "In small letters: what came out of a tool that has nothing else to say."
+  },
+  "freeFrom": "Free from {time}",
+  "@freeFrom": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "goesAlready": "Has this job now",
+  "goingQuote": "Quote open",
+  "goingService": "Says what is wrong",
+  "goingPlace": "Asked for the place",
+  "goingDestination": "Asked where to",
+  "goingWhen": "Asked for the time",
+  "goingTalks": "Talking",
+  "handedBackAt": "{name} handed back at {time}",
+  "@handedBackAt": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "joinedAt": "{name} joined at {time}",
+  "@joinedAt": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "hoursShort": "h",
+  "jobsCount": "{count, plural, =0{No jobs} one{{number} job} other{{number} jobs}}",
+  "@jobsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "messageAsPerson": "Your message",
+  "millisecondsShort": "ms",
+  "nothing": "Nothing",
+  "offBreak": "Break",
+  "offVan": "Van in the workshop",
+  "offSick": "Sick",
+  "openShort": "open",
+  "placeAndName": "{place}, {name}",
+  "@placeAndName": {
+    "placeholders": {
+      "place": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "quoted": "“{text}”",
+  "@quoted": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "sayCalled": "Have you called {number}?",
+  "@sayCalled": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "sayWhere": "Where are you exactly?",
+  "sayOutside": "Please stay outside.",
+  "sayMoment": "One moment, I am looking.",
+  "sayCallYou": "May I call you?",
+  "takeAwayAsk": "Take the job away from {unit}?",
+  "@takeAwayAsk": {
+    "placeholders": {
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "takeAwayText": "Nida looks for another unit at once.",
+  "talksEmpty": "Nobody is talking to Nida",
+  "talksEmptyText": "New conversations appear here.",
+  "tipDriving": "{time} to {place}",
+  "@tipDriving": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      },
+      "place": {
+        "type": "String"
+      }
+    }
+  },
+  "toolArguments": "What went in",
+  "toolResult": "What came out",
+  "toolFailed": "did not work",
+  "toolFeeChanged": "the fee has changed",
+  "toolNotFound": "nothing found",
+  "toolWrongState": "not possible any more",
+  "unitDayEmpty": "No jobs today.",
+  "us": "Us",
+  "whatHappened": "What happened",
+  "windowsFound": "{count, plural, =0{no window} one{{number} window} other{{number} windows}}",
+  "@windowsFound": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "withOther": "{name}, with {person}",
+  "@withOther": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "person": {
+        "type": "String"
+      }
+    }
+  },
+  "withYou": "{name}, with you",
+  "@withYou": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "writeInArabic": "Write in Arabic",
+  "writeInEnglish": "Write in English",
+  "youAnswer": "You are answering",
+  "searchBookings": "Number, customer or phone",
+  "searchTalks": "Customer, phone or booking number",
+  "searchUnits": "Unit, name or plate",
+  "nextDays": "{count, plural, =1{Next day} other{Next {number} days}}",
+  "@nextDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "sortedBy": "Sorted by",
+  "bookingsNone": "No bookings yet",
+  "talkOpen": "Open",
+  "talkClosed": "Closed",
+  "whoAnswers": "Who answers",
+  "aPerson": "A person",
+  "planTitle": "Plan the whole day at once",
+  "planIntro": "Nida spreads all jobs that no unit has accepted yet, with the least driving. Nothing changes before you use the plan.",
+  "planJobs": "{count, plural, =0{No job can be moved any more} one{One job can still be moved} other{{number} jobs can still be moved}}",
+  "@planJobs": {"placeholders": {"count": {"type": "int"}, "number": {"type": "String"}}},
+  "planChangeTo": "{code} to {to}, {after}",
+  "@planChangeTo": {"placeholders": {"code": {"type": "String"}, "to": {"type": "String"}, "after": {"type": "String"}}},
+  "planChanges": "Changes",
+  "planMap": "Map of the changes",
+  "planWithoutUnit": "{count, plural, one{One job finds no unit} other{{number} jobs find no unit}}",
+  "@planWithoutUnit": {"placeholders": {"count": {"type": "int"}, "number": {"type": "String"}}},
+  "figuresOfVisits": "of the visits began in time",
+  "figuresBeforeValue": "the time before, {value}",
+  "@figuresBeforeValue": {"placeholders": {"value": {"type": "String"}}},
+  "figuresInTime": "{percent} in time",
+  "@figuresInTime": {"placeholders": {"percent": {"type": "String"}}},
+  "figuresVisits": "{count, plural, =0{no visits} one{{number} visit} other{{number} visits}}",
+  "@figuresVisits": {"placeholders": {"count": {"type": "int"}, "number": {"type": "String"}}},
+  "figuresMostFor": "{visits}, most often for {service}",
+  "@figuresMostFor": {"placeholders": {"visits": {"type": "String"}, "service": {"type": "String"}}},
+  "figuresVisitsDay": "Visits, each day",
+  "figuresTakeoversDay": "Taken over by a person, each day",
+  "figuresMinutesEarly": "{minutes} min early",
+  "@figuresMinutesEarly": {"placeholders": {"minutes": {"type": "String"}}},
+  "figuresMinutesLate": "{minutes} min late",
+  "@figuresMinutesLate": {"placeholders": {"minutes": {"type": "String"}}},
+  "figuresMore": "more than {what}",
+  "@figuresMore": {"placeholders": {"what": {"type": "String"}}},
+  "figuresFromTo": "{from} to {to}",
+  "@figuresFromTo": {"placeholders": {"from": {"type": "String"}, "to": {"type": "String"}}},
+  "figuresFaster": "{time} faster than the time before",
+  "@figuresFaster": {"placeholders": {"time": {"type": "String"}}},
+  "figuresSlower": "{time} slower than the time before",
+  "@figuresSlower": {"placeholders": {"time": {"type": "String"}}},
+  "figuresNoOneElse": "{count, plural, one{of {number} conversation needed nobody else} other{of {number} conversations needed nobody else}}",
+  "@figuresNoOneElse": {"placeholders": {"count": {"type": "int"}, "number": {"type": "String"}}},
+  "figuresNothingYet": "Nothing happened in this time",
+  "columnDay": "Day",
+  "columnShare": "Share",
+  "columnCases": "Cases",
+  "columnDifference": "Difference",
+  "priceWithCallOut": "from {price} with call-out",
+  "@priceWithCallOut": {"placeholders": {"price": {"type": "String"}}},
+  "fieldBetween": "Between {from} and {to}",
+  "@fieldBetween": {"placeholders": {"from": {"type": "String"}, "to": {"type": "String"}}},
+  "serviceActive": "Customers can book it",
+  "serviceNotActive": "Customers cannot book it",
+  "versionMine": "What you wrote",
+  "versionNow": "How it stands now",
+  "searchServices": "Name of a service",
+  "searchPeople": "Name, e-mail or phone",
+  "accountOn": "Active",
+  "accountOff": "Switched off",
+  "neverSignedIn": "Never",
+  "unitsWithoutAccount": "Only units without an account are here.",
+  "unitsAllTaken": "Every unit has an account already.",
+  "passwordOnce": "Copy it now: nobody can read it later.",
+  "personAdded": "{name} can sign in now",
+  "@personAdded": {"placeholders": {"name": {"type": "String"}}},
+  "activityNone": "Nothing has been done yet",
+  "formerColleague": "A former colleague",
+  "openBooking": "Open the booking",
+  "activityKind": "What",
+  "actUserCreated": "New people",
+  "actRoleChanged": "Roles",
+  "actUserDisabled": "Accounts switched off",
+  "actUserEnabled": "Accounts switched on",
+  "actServiceChanged": "Services and prices",
+  "actUnitOff": "Units off duty",
+  "actUnitOn": "Units back on duty",
+  "actUnitAssigned": "Units chosen by hand",
+  "actPlanApplied": "Plans",
+  "actBookingCancelled": "Cancelled bookings",
+  "actStep": "Steps for technicians",
+  "actTakeOver": "Conversations taken over",
+  "actHandBack": "Conversations handed back",
+  "actClearEmergency": "Emergencies that ended",
+  "stepDeclined": "Declined",
+  "stepReleased": "Taken back from the unit",
+  "urgentVisit": "Urgent",
+  "scheduledVisit": "By appointment",
+  "currency": "AED",
+  "simulatorPhone": "The phone of a customer",
+  "simulatorAgain": "Another customer",
+  "simulatorHello": "Write to Nida as a customer would",
+  "simulatorJson": "JSON",
+  "simulatorIn": "Comes in",
+  "simulatorOut": "Goes out",
+  "simulatorNothing": "Every message appears here as it would go over the wire.",
+  "simulatorSentPlace": "My place on the map"
+}

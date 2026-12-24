@@ -1,0 +1,14 @@
+{
+  "name": "nida-drive",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "drive": "node drive.mjs",
+    "pictures": "node pictures.mjs"
+  },
+  "dependencies": {
+    "puppeteer-core": "^26.3.0",
+    "sharp": "~0.35.6"
+  },
+  "packageManager": "pnpm@11.3.0"
+}

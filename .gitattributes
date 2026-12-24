@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.bin binary
+*.ttf binary
+*.woff2 binary
+*.png binary
+*.jpg binary
+*.webp binary
+lib/design/icons.g.dart linguist-generated=true
