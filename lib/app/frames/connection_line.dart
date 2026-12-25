@@ -16,7 +16,7 @@ class ConnectionLine extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final isInside = ref.watch(sessionProvider) != null;
+    final me = ref.watch(sessionProvider);
     final reach = ref.watch(reachProvider);
     final live = ref.watch(liveProvider).status;
     final waiting = ref.watch(outboxProvider.select((it) => it.isStuck ? it.steps.length : 0));
@@ -26,9 +26,13 @@ class ConnectionLine extends ConsumerWidget {
       builder: (context, page) {
         final words = context.words;
         final (icon, text) = switch (reach.last) {
-          _ when !isInside => (null, null),
+          _ when me == null => (null, null),
           _ when waiting > 0 => (NIcons.offline, words.stepsWaiting(waiting, context.format.number(waiting))),
-          final last? when reach.isLost => (NIcons.offline, words.offlineLine(context.format.time(last))),
+          // Who works here reads every other time in 24 hours as well.
+          final last? when reach.isLost => (
+            NIcons.offline,
+            words.offlineLine(me.role == Role.customer ? context.format.time(last) : context.format.time24(last)),
+          ),
           null when reach.isLost => (NIcons.offline, words.problemNoAnswer),
           _ when live.value == LiveStatus.lost => (NIcons.clock, words.liveLost),
           _ => (null, null),
@@ -40,7 +44,12 @@ class ConnectionLine extends ConsumerWidget {
             if (context.isStill) line else AnimatedSize(duration: Motion.move, curve: Motion.moveCurve, child: line),
             Expanded(
               // The line has taken the room below the clock of a phone already.
-              child: MediaQuery.removePadding(context: context, removeTop: text != null, child: page!),
+              child: MediaQuery.removePadding(
+                context: context,
+                removeTop: text != null,
+                // A page hides from screen readers what was painted before it, and that shall not be this line.
+                child: Semantics(container: true, explicitChildNodes: true, child: page),
+              ),
             ),
           ],
         );

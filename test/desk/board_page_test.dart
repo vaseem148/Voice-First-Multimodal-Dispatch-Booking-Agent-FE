@@ -249,6 +249,35 @@ void main() {
       await tester.settle();
       expect(server.sent('cancelBooking').single.body, {'reason': 'duplicate', 'fee_fils': 0});
     });
+
+    testWidgets('is taken away from its unit, but not without a reason', (tester) async {
+      server
+        ..on(
+          'getBooking',
+          (_) => detail({
+            'state': 'en_route',
+            'can': {'unassign': true},
+          }),
+        )
+        ..answer('takeStep', Examples.of('Booking', {'state': 'confirmed', 'unit': null}));
+      final away = find.text('Take the job away');
+      await open(tester, '/desk?job=$_leak');
+      await tester.scrollUntilVisible(away, 80, scrollable: find.byType(Scrollable).last);
+      await tester.tap(away);
+      await tester.settle();
+      await tester.tap(away.last);
+      await tester.settle();
+      expect(server.sent('takeStep'), isEmpty);
+      await tester.tap(find.text('Problem with the van'));
+      await tester.pump();
+      await tester.tap(away.last);
+      await tester.settle();
+      expect(server.sent('takeStep').single.body, {
+        'step': 'release',
+        'occurred_at': isA<String>(),
+        'note': 'Problem with the van',
+      });
+    });
   });
 
   testWidgets('a unit goes off duty with a reason, and what became of its jobs is said', (tester) async {

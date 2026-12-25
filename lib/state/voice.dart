@@ -84,6 +84,7 @@ final class Voice {
     String? heard,
     int? secondsLeft,
     bool? tellsLevel,
+    Deaf? Function()? deaf,
     ({int seq, int? said})? Function()? saying,
   }) => Voice(
     microphone: microphone ?? this.microphone,
@@ -92,7 +93,7 @@ final class Voice {
     about: about,
     secondsLeft: secondsLeft ?? this.secondsLeft,
     tellsLevel: tellsLevel ?? this.tellsLevel,
-    deaf: deaf,
+    deaf: deaf == null ? this.deaf : deaf(),
     heardNothing: heardNothing,
     hasMovedOn: hasMovedOn,
     noted: noted,
@@ -198,9 +199,13 @@ class VoiceState extends Notifier<Voice> {
 
   @override
   Voice build() {
-    _ear = ref.watch(earProvider);
+    _ear = ref.read(earProvider);
     _mouth = ref.watch(mouthProvider);
     ref
+      // Whether the server writes down recordings is known a moment after the page. Whoever speaks by then is not interrupted; the next time counts.
+      ..listen(earProvider, (_, ear) {
+        if (state.microphone == Microphone.closed) state = state._with(deaf: () => ear.isDeaf);
+      })
       ..listen(talkProvider, (_, now) => _changed(now.value))
       ..listen(soundProvider, (_, isOn) {
         if (!isOn) hush();
@@ -224,7 +229,7 @@ class VoiceState extends Notifier<Voice> {
   /// False: here nobody can be heard, and that was known before.
   bool listen(Language language, {String? about}) {
     _language = language;
-    if (_ear.isDeaf != null) return false;
+    if (ref.read(earProvider).isDeaf != null) return false;
     _open(about: about);
     return true;
   }
@@ -235,6 +240,7 @@ class VoiceState extends Notifier<Voice> {
     if (talk == null || talk.isClosed) return;
     _mouth.wake();
     hush();
+    _ear = ref.read(earProvider);
     _isByItself = byItself;
     level.value = 0;
     state = Voice(microphone: Microphone.opening, about: about);

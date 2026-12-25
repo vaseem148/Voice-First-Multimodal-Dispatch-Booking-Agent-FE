@@ -7,6 +7,9 @@ import '../support/pump.dart';
 final _arabicLetter = RegExp(r'[\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFE]');
 final _latinWord = RegExp('[A-Za-z]{2,}');
 
+/// A line of a label that comes again right after itself.
+final _saysTwice = RegExp(r'^([^\n]*[A-Za-z][^\n]*)\n\1$', multiLine: true);
+
 /// Units and bookings are called the same in every language, and so are the marks of the languages themselves.
 final _code = RegExp(r'\b[A-Z]{2,4}-\d{2,6}\b|^(EN|AR)$');
 
@@ -63,6 +66,16 @@ void main() {
           expect(direction(tester), TextDirection.ltr, reason: address);
           final arabic = tester.readable.where((text) => text != 'العربية' && _arabicLetter.hasMatch(text));
           expect(arabic, isEmpty, reason: address);
+          expect(
+            find.semantics.byPredicate((node) => node.flagsCollection.isHeader),
+            findsAtLeast(1),
+            reason: 'a heading for screen readers on $address',
+          );
+          expect(
+            find.semantics.byPredicate((node) => _saysTwice.hasMatch(node.label)),
+            findsNothing,
+            reason: 'the same thing twice on $address',
+          );
         }
       });
     }

@@ -4,12 +4,12 @@
 //   the server on port 4019 with its demo company, the built app on port 3019 (README, "Quick start")
 //   pnpm drive [part of a name]          PICTURES=folder keeps a picture of every page of a check that has failed
 import assert from 'node:assert/strict'
-import { mkdtempSync, writeFileSync } from 'node:fs'
+import { mkdtempSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
-import { elements, find, go, gone, launch, PHONE, press, type, visit, wait, WIDE } from './browser.mjs'
+import { elements, find, go, gone, launch, PHONE, press, SITE, type, visit, wait, WIDE } from './browser.mjs'
 import { inArabic, pagesOf, SIZES } from './pages.mjs'
-import { agree, AR, EN, enter, nameOf, reaches, say } from './people.mjs'
+import { agree, AR, canBegin, EN, enter, finish, nameOf, reaches, say, work } from './people.mjs'
 import { wall } from './photo.mjs'
 import { hear, isSpeaking, said, withEars } from './voice.mjs'
 
@@ -17,6 +17,9 @@ const only = (process.argv[2] ?? '').toLowerCase()
 const browser = await launch()
 const problems = []
 const results = { ok: 0, failed: 0 }
+const folder = mkdtempSync(join(tmpdir(), 'nida-'))
+const photo = join(folder, 'proof.png')
+writeFileSync(photo, wall())
 
 async function check(name, work) {
   if (!name.toLowerCase().includes(only)) return
@@ -52,7 +55,8 @@ async function check(name, work) {
 await check('a guest says one sentence, says yes, follows the van and cancels', async (person) => {
   const guest = await person('customer', { size: PHONE })
   await reaches(guest, '/talk')
-  await say(guest, 'My AC is not cooling, please come as soon as you can to Marina Gate 2, flat 1804')
+  // This and the first one of the next check are the sentences that the README promises.
+  await say(guest, 'My AC is not cooling, I am in Dubai Marina, as soon as possible.')
   await agree(guest)
   await find(guest, /^Booked\nND-\d{6}/)
   await press(guest, /^(Follow|See the booking)$/, { last: true })
@@ -67,7 +71,7 @@ await check('a guest says one sentence, says yes, follows the van and cancels', 
 
 await check('a visit is booked for a day and moved in the same conversation', async (person) => {
   const guest = await person('customer')
-  await say(guest, 'My washing machine drain is blocked in JVC, any time in three days is fine')
+  await say(guest, 'My AC is not cooling, I am in Dubai Marina, tomorrow after six.')
   await agree(guest)
   await find(guest, /^Booked\nND-\d{6}/)
   await press(guest, 'See the booking')
@@ -143,33 +147,69 @@ await check('somebody in danger: numbers at once, the desk hears of it, nobody s
   await gone(desk, /Smell of gas/)
 })
 
+/** A technician who can begin with a job. */
+async function withJob(person) {
+  for (let i = 0; i < 4; i++) {
+    const technician = await person('technician', { size: PHONE })
+    if (await canBegin(technician, photo)) return technician
+  }
+  throw new Error('nobody gives the technician a job that can begin')
+}
+
 await check('a technician takes a job, works through it and finishes with a photo', async (person) => {
-  const file = join(mkdtempSync(join(tmpdir(), 'nida-')), 'proof.png')
-  writeFileSync(file, wall())
-  const technician = await person('technician', { size: PHONE })
-  await reaches(technician, '/jobs')
-  await find(technician, /^(Accept|I am leaving|I am here|Start working|Finish)$/)
-  // An offer waits here, unless Rashid's day is full after many runs of this script.
-  if ((await elements(technician)).some((e) => e.text === 'Accept')) {
-    await press(technician, 'Accept')
-    await wait(1000)
-  }
-  // His day has begun already: whichever step comes next is taken, up to the last one.
-  for (let step = ''; step !== 'Finish'; ) {
-    step = (await find(technician, /^(I am leaving|I am here|Start working|Finish)$/)).text
-    // The button of the next step stands where the last one was, and a second tap right after the first is not meant for it.
-    await wait(1000)
-    await press(technician, step)
-    if (step === 'Finish') break
-    await gone(technician, step)
-    if (step === 'I am leaving' && (await elements(technician)).some((e) => e.text === 'Not now')) await press(technician, 'Not now')
-  }
-  await find(technician, 'What did you do?')
-  const [chooser] = await Promise.all([technician.waitForFileChooser(), press(technician, /^Choose a photo$|or choose them$/)])
-  await chooser.accept([file])
-  await find(technician, 'Remove photo 1')
-  await press(technician, 'Done')
-  await gone(technician, 'What did you do?')
+  const technician = await withJob(person)
+  await work(technician, 'Finish')
+  await finish(technician, photo)
+})
+
+/** Opens the job that is under way, at the technician and at the desk. */
+async function openJob(technician, desk) {
+  await press(technician, /\n\d\d:\d\d$/, { first: true })
+  await reaches(technician, (path) => path.startsWith('/jobs/'))
+  await go(desk, `/desk?job=${technician.url().slice(`${SITE}/jobs/`.length)}`)
+  await find(desk, /^ND-\d{6}/)
+}
+
+/** Takes the network away or gives it back. Chrome writes into the console what fails because of that, and that is no mistake. */
+async function network(page, isThere, alsoExpected = '') {
+  page.expects = new RegExp(`ERR_INTERNET_DISCONNECTED|ERR_NETWORK_CHANGED|WebSocket${alsoExpected}`)
+  await page.setOfflineMode(!isThere)
+}
+
+await check('a technician without a network works on, and the desk hears of every step when it is back', async (person) => {
+  const technician = await withJob(person)
+  const desk = await person('dispatcher')
+  await work(technician, 'I am leaving')
+  await openJob(technician, desk)
+  await network(technician, false)
+  await work(technician, 'Start working')
+  await find(technician, 'Offline: 2 steps wait')
+  await work(technician, 'Finish')
+  await finish(technician, photo)
+  await find(technician, 'Offline: 3 steps wait')
+  // In the history of a job every line begins with its time.
+  assert.ok(!(await elements(desk)).some((e) => /\nArrived\n/.test(e.text)), 'the desk knows it already')
+  await network(technician, true)
+  for (const step of [/\nArrived\n/, /\nWork has started\n/, /\nDone\n/, 'Photo']) await find(desk, step, { timeout: 60_000 })
+  await gone(technician, /^Offline/)
+})
+
+await check('a job goes to a colleague while the technician has no network: the step is taken back, and the page says why', async (person) => {
+  const technician = await withJob(person)
+  const desk = await person('dispatcher')
+  await work(technician, 'I am leaving')
+  await openJob(technician, desk)
+  await network(technician, false)
+  await press(desk, 'Take the job away')
+  await press(desk, 'Problem with the van')
+  await press(desk, 'Take the job away', { last: true })
+  await find(desk, /\nNo longer with .*Problem with the van/s)
+  await work(technician, 'I am here')
+  await find(technician, 'Offline: one step waits')
+  // The server refuses the step of somebody who does not have the job any more.
+  await network(technician, true, '|409')
+  await find(technician, 'This job went to a colleague', { timeout: 60_000 })
+  await gone(technician, /^Offline/)
 })
 
 await check('in Arabic: a guest books, everything is mirrored, the desk reads both languages', async (person) => {
@@ -251,11 +291,10 @@ function layout(page) {
 await check('the network goes away while somebody writes, and nothing is lost or sent twice', async (person) => {
   const guest = await person('customer', { size: PHONE })
   await say(guest, 'I have a flat tyre')
-  guest.expects = /ERR_INTERNET_DISCONNECTED|ERR_NETWORK_CHANGED|WebSocket/
-  await guest.setOfflineMode(true)
+  await network(guest, false)
   await say(guest, 'I am in Business Bay')
   await wait(2500)
-  await guest.setOfflineMode(false)
+  await network(guest, true)
   await find(guest, /Business Bay/)
   await find(guest, EN.yes, { timeout: 40_000 })
   const said = (await elements(guest)).filter((e) => e.text === 'I am in Business Bay' && e.role !== 'span')
@@ -281,4 +320,5 @@ await check('with the keyboard alone a dispatcher opens a job and comes back', a
 
 console.log(`\n${results.ok} passed, ${results.failed} failed`)
 await browser.close()
+rmSync(folder, { recursive: true })
 process.exit(results.failed ? 1 : 0)

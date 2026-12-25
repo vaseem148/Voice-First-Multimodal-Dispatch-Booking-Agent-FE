@@ -72,10 +72,14 @@ class Writer extends StatelessWidget {
                   border: InputBorder.none,
                   counterText: '',
                   contentPadding: const EdgeInsets.symmetric(vertical: _around),
-                  hint: NHint(
-                    hint,
-                    style: context.type.body.copyWith(fontSize: 16, color: context.colors.inkSoft),
-                    textDirection: Directionality.of(context),
+                  // A screen reader says it after the name of the field.
+                  hint: ExcludeSemantics(
+                    excluding: hint == label,
+                    child: NHint(
+                      hint,
+                      style: context.type.body.copyWith(fontSize: 16, color: context.colors.inkSoft),
+                      textDirection: Directionality.of(context),
+                    ),
                   ),
                 ),
               ),

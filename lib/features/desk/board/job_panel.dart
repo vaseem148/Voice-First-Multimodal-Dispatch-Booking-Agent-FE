@@ -63,22 +63,18 @@ class _JobPanelState extends ConsumerState<JobPanel> with Doing {
   }
 
   Future<void> _takeAway(Booking job) async {
-    final words = context.words;
-    final sure = await showNDialog<bool>(
+    final why = await showNSheet<String>(
       context,
-      title: words.takeAwayAsk(job.unit?.code ?? ''),
-      text: words.takeAwayText,
-      answers: [
-        NAnswer(words.takeAway, true, look: ButtonLook.ink),
-        NAnswer(words.cancelKeep, false),
-      ],
+      title: context.words.takeAwayAsk(job.unit?.code ?? ''),
+      width: 460,
+      builder: (context) => const _TakeAwayForm(),
     );
-    if (!(sure ?? false)) return;
+    if (why == null) return;
     await _change(
       'release',
       (api) => api.takeStep(
         id: widget.id,
-        body: TakeStepRequest(step: JobStep.release, occurredAt: clock.now().toUtc()),
+        body: TakeStepRequest(step: JobStep.release, occurredAt: clock.now().toUtc(), note: why),
       ),
     );
   }
@@ -475,6 +471,57 @@ class _Proof extends StatelessWidget {
         Padding(padding: const EdgeInsets.only(top: 7), child: Fact(NIcons.note, note)),
     ],
   );
+}
+
+/// Why a job is taken away. It stands in the history then, and the server does not do it without.
+class _TakeAwayForm extends StatefulWidget {
+  const new();
+
+  @override
+  State<_TakeAwayForm> createState() => _TakeAwayFormState();
+}
+
+class _TakeAwayFormState extends State<_TakeAwayForm> {
+  final _why = TextEditingController();
+
+  @override
+  void dispose() {
+    _why.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final words = context.words;
+    return ListenableBuilder(
+      listenable: _why,
+      builder: (context, _) {
+        final why = _why.text.trim();
+        return Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Text(words.takeAwayText, style: context.type.body.copyWith(color: context.colors.inkSoft)),
+            const SizedBox(height: Space.x4),
+            Wrap(
+              spacing: Space.x2,
+              runSpacing: Space.x2,
+              children: [
+                for (final reason in [words.declineVan, words.declineTools, words.declineFar])
+                  NChip(reason, flat: true, selected: why == reason, onPressed: () => _why.text = reason),
+              ],
+            ),
+            const SizedBox(height: Space.x3),
+            NField(label: words.reason, controller: _why, maxLength: 300),
+            const SizedBox(height: Space.x5),
+            NButton(words.takeAway, expand: true, onPressed: why.isEmpty ? null : () => Navigator.of(context).pop(why)),
+            const SizedBox(height: Space.x2),
+            NButton.mist(words.cancelKeep, expand: true, onPressed: () => Navigator.of(context).pop()),
+          ],
+        );
+      },
+    );
+  }
 }
 
 /// Why, and what it costs the customer.

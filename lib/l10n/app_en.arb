@@ -283,17 +283,6 @@
       }
     }
   },
-  "unitsNowFree": "{units}, {free} of them are free",
-  "@unitsNowFree": {
-    "placeholders": {
-      "units": {
-        "type": "String"
-      },
-      "free": {
-        "type": "String"
-      }
-    }
-  },
   "peopleTalking": "{count, plural, one{{number} person is talking to Nida} other{{number} people are talking to Nida}}",
   "@peopleTalking": {
     "placeholders": {
@@ -377,31 +366,6 @@
         "type": "String"
       },
       "own": {
-        "type": "String"
-      }
-    }
-  },
-  "voiceprintPerson": "{messages}, {own} from the customer, {person} from a colleague",
-  "@voiceprintPerson": {
-    "placeholders": {
-      "messages": {
-        "type": "String"
-      },
-      "own": {
-        "type": "String"
-      },
-      "person": {
-        "type": "String"
-      }
-    }
-  },
-  "messageCount": "{count, plural, one{{number} message} other{{number} messages}}",
-  "@messageCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "number": {
         "type": "String"
       }
     }
@@ -1037,7 +1001,6 @@
   },
   "conversationsEmpty": "What you talk about with Nida will be here",
   "conversationOpen": "Still open",
-  "talkAgain": "Talk about this again",
   "outcomeBooked": "Booked",
   "outcomeRescheduled": "Moved",
   "outcomeCancelled": "Cancelled",
@@ -1359,7 +1322,6 @@
   "reason": "Reason",
   "boardEmpty": "No open jobs",
   "boardEmptyText": "The simulation starts new ones every few minutes.",
-  "alertTone": "Tone for emergencies",
   "unitFree": "Free",
   "@unitFree": {
     "description": "What units do"
@@ -1546,7 +1508,6 @@
       }
     }
   },
-  "figuresBefore": "the time before",
   "figuresEta": "Are our estimates right?",
   "figuresEtaText": "Half of the vans arrive within {time} of the estimate, {percent} within {limit}.",
   "@figuresEtaText": {
@@ -1562,8 +1523,6 @@
       }
     }
   },
-  "figuresEarly": "early",
-  "figuresLate": "late",
   "figuresOnTime": "on time",
   "figuresAccept": "How fast does somebody accept?",
   "figuresAlone": "How much does Nida do alone?",
@@ -1612,14 +1571,6 @@
   "durationMinutes": "Minutes",
   "nameEnglish": "Name in English",
   "nameArabic": "Name in Arabic",
-  "changedMeanwhile": "{name} has just changed this",
-  "@changedMeanwhile": {
-    "placeholders": {
-      "name": {
-        "type": "String"
-      }
-    }
-  },
   "useMine": "Use mine",
   "useTheirs": "Use the other one",
   "newPerson": "New person",

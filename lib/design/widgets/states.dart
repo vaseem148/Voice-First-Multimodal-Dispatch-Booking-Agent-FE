@@ -132,7 +132,10 @@ class NEmpty extends StatelessWidget {
             children: [
               NBowl(child: icon == null ? const SizedBox.shrink() : NIcon(icon!, size: 40)),
               const SizedBox(height: Space.x1),
-              Text(title, style: type.title, textAlign: TextAlign.center),
+              Semantics(
+                header: true,
+                child: Text(title, style: type.title, textAlign: TextAlign.center),
+              ),
               if (text case final text?) ...[
                 const SizedBox(height: Space.x2),
                 Text(

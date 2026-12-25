@@ -309,6 +309,13 @@ class _BoardPageState extends ConsumerState<BoardPage> {
                             child: HomeMark(path: Paths.desk),
                           ),
                         ),
+                        // There is no room for a title here. Screen readers look for one.
+                        Semantics(
+                          container: true,
+                          header: true,
+                          label: context.words.navBoard,
+                          child: const SizedBox.square(dimension: 1),
+                        ),
                         const Spacer(),
                         DeskMenu(builder: (context, open) => AccountButton(onPressed: open)),
                       ],

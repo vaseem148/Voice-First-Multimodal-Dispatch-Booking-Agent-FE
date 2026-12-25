@@ -223,7 +223,10 @@ class _Sentence extends StatelessWidget {
         ),
         const SizedBox(height: Space.x1),
       ],
-      NSay(text, spoken: spoken, locale: context.localeOf(language)),
+      Semantics(
+        header: true,
+        child: NSay(text, spoken: spoken, locale: context.localeOf(language)),
+      ),
     ],
   );
 }

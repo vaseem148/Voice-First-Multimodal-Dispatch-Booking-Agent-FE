@@ -4,6 +4,9 @@ import { reaches } from './people.mjs'
 
 export const SIZES = { phone: PHONE, tablet: { width: 820, height: 1180 }, laptop: { width: 1024, height: 768 }, wide: WIDE }
 
+/** A conversation on the board: who it is, what is going on, what was said last. */
+const TALK = /^(?!On time|At risk|Late)[\p{L} .'-]+, [\p{L} ]+, ./u
+
 /** The page or panel that opens behind the first thing that says this. */
 const behind = (name, where, row) => ({
   name,
@@ -22,7 +25,7 @@ const PAGES = {
   administrator: [
     '/desk',
     behind('desk-job', '/desk', /^(On time|At risk|Late), /),
-    behind('desk-talk', '/desk?show=talks', /, (Nida is asking|Nida is answering|Wants to talk to a person|Waiting)/),
+    behind('desk-talk', '/desk?show=talks', TALK),
     '/desk/plan',
     '/desk/bookings',
     '/desk/conversations',

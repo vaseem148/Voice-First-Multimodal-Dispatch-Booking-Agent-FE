@@ -30,7 +30,7 @@ class _World {
       server: server,
       live: live,
       store: store,
-      overrides: [earProvider.overrideWithValue(this.ear), mouthProvider.overrideWithValue(this.mouth)],
+      overrides: [earProvider.overrideWith((_) => this.ear), mouthProvider.overrideWithValue(this.mouth)],
     )..listen(talkProvider, (_, _) {});
     unawaited(app.read(talkProvider.notifier).open(Language.en));
     run();
@@ -38,7 +38,7 @@ class _World {
   }
 
   final FakeAsync time;
-  final FakeEar ear;
+  FakeEar ear;
   final FakeMouth mouth;
   final server = FakeApi();
   final live = FakeLive();
@@ -66,6 +66,13 @@ class _World {
 
   void hear(String words) {
     ear.hear(words);
+    run();
+  }
+
+  /// Only now it is known how somebody can be heard here.
+  void learn(FakeEar other) {
+    ear = other;
+    app.invalidate(earProvider);
     run();
   }
 
@@ -424,6 +431,32 @@ void main() {
         ..run()
         ..run(const Duration(seconds: 20));
       expect(world.now, const Voice(microphone: Microphone.open, isRecording: true));
+    });
+
+    _test(
+      'is possible as soon as the server says so, also when nobody could be heard before',
+      ear: () => FakeEar(isDeaf: Deaf.browser),
+      (world) {
+        expect(world.now.deaf, Deaf.browser);
+        world.learn(FakeEar(records: true));
+        expect(world.now, const Voice());
+        world.listen();
+        expect(world.now, const Voice(microphone: Microphone.open, isRecording: true));
+      },
+    );
+
+    _test('is learned while somebody speaks: the words go on, and the next time counts', (world) {
+      final first = world.ear;
+      world
+        ..listen()
+        ..hear('my AC is')
+        ..learn(FakeEar(records: true));
+      expect(world.now.heard, 'my AC is');
+      first.hear('my AC is leaking');
+      world.run(const Duration(milliseconds: 2200));
+      expect(world.sent, [('My AC is leaking', 'voice')]);
+      world.listen();
+      expect(world.now.isRecording, isTrue);
     });
   });
 

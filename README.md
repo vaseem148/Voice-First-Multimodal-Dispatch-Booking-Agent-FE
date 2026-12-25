@@ -167,7 +167,7 @@ tool/         client, map, typeface and icons are made here
 
 ## Tests
 
-1,257 tests run on GitHub with every push, and in less than three minutes on a laptop. 15 checks in the browser need the server as
+1,260 tests run on GitHub with every push, and in less than three minutes on a laptop. 17 checks in the browser need the server as
 well, so they run on the laptop only.
 
 - **Every page without a server.** A stand-in answers with the examples of the contract, so a test breaks when the contract changes.
@@ -213,7 +213,8 @@ The free server sleeps after a quarter of an hour. Then the first page says so, 
   writes. Nida keeps the text, never the sound. How well she hears in a loud street was not measured.
 - **The first visit loads about 3.2 MB**, half of it the engine of Flutter. A drawing is there before, but it is slower than a page
   made of HTML, and a search engine reads little of it.
-- **Photos that wait** for the network are kept in memory in a browser. Whoever closes it finishes the job with the note only.
+- **Photos that wait** for the network are kept in memory in a browser. Whoever closes it before finishes the job with the note only,
+  and without a note has to finish it again.
 - **No push messages.** A technician hears of a job while the app is open.
 - **Times of arrival are estimates** of the server, without real roads; the line of a trip on the map is one too.
 - The simulator of the WhatsApp-style channel shows what a real connection would exchange. It is connected to nothing.

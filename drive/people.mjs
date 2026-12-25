@@ -43,7 +43,9 @@ export async function enter(page, role, words = EN) {
 
 /** Writes something in the conversation: in a wide window the field is always there, on a phone it stands behind a button at first. */
 export async function say(page, text, words = EN) {
-  if (!(await elements(page)).some((e) => words.field.test(e.text))) await press(page, words.instead)
+  // For a moment there is neither of them: when the first sentence turns the greeting into a conversation.
+  const { text: way } = await find(page, new RegExp(`${words.field.source}|^${words.instead}$`))
+  if (way === words.instead) await press(page, words.instead)
   await type(page, words.field, text)
   if (page.viewport().hasTouch) await press(page, words.send)
   else await page.keyboard.press('Enter')
@@ -74,4 +76,64 @@ export async function nameOf(page) {
   await press(page, 'Close')
   await gone(page, 'Sign out')
   return text
+}
+
+const STEPS = ['I am leaving', 'I am here', 'Start working', 'Finish']
+
+/** One step of the job after the other, from whichever comes next up to this one. */
+export async function work(page, last) {
+  for (;;) {
+    const { text: step } = await find(page, new RegExp(`^(${STEPS.join('|')})$`))
+    if (STEPS.indexOf(step) > STEPS.indexOf(last)) return
+    // The button of the next step stands where the last one was, and a second tap right after the first is not meant for it.
+    await wait(1000)
+    await press(page, step)
+    if (step === 'Finish') return
+    await gone(page, step)
+    // The app offers to open the navigation.
+    if (step === 'I am leaving') {
+      await press(page, 'Not now')
+      await gone(page, 'Not now')
+    }
+  }
+}
+
+/** Says yes to every job of this page that waits for an answer. */
+async function accept(page) {
+  for (;;) {
+    const { length: waiting } = (await elements(page)).filter((e) => e.text === 'Accept')
+    if (waiting === 0) return
+    await press(page, 'Accept', { first: true })
+    // It goes to its place in the day.
+    await wait(1000)
+  }
+}
+
+/**
+ * Brings the day of a technician to a job that can begin, and says whether there is one. If not, it helps to sign in again: whoever does that is given a new
+ * job, but not before the last one is finished and every offer is answered, also one for tomorrow.
+ */
+export async function canBegin(page, photo) {
+  await find(page, /\n\d\d:\d\d$/, { first: true })
+  if ((await elements(page)).some((e) => STEPS.indexOf(e.text) > 0)) {
+    await work(page, 'Finish')
+    await finish(page, photo)
+    return false
+  }
+  await accept(page)
+  if ((await elements(page)).some((e) => e.text === 'I am leaving')) return true
+  await press(page, 'The next day')
+  await find(page, 'Accept', { first: true })
+  await accept(page)
+  return false
+}
+
+/** What was done, with a photo of it. */
+export async function finish(page, photo) {
+  await find(page, 'What did you do?')
+  const [chooser] = await Promise.all([page.waitForFileChooser(), press(page, /^Choose a photo$|or choose them$/)])
+  await chooser.accept([photo])
+  await find(page, 'Remove photo 1')
+  await press(page, 'Done')
+  await gone(page, 'What did you do?')
 }

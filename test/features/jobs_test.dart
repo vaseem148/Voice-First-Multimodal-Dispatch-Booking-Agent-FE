@@ -266,6 +266,7 @@ void main() {
     await tap(tester, 'Start working', pass);
     expect(says(tester, 'Working since 18:05'), isTrue);
     expect(says(tester, 'Offline: 2 steps wait'), isTrue);
+    expect(find.semantics.byLabel('Offline: 2 steps wait'), findsOne, reason: 'a screen reader says it as well');
     server
       ..calls.clear()
       ..on('takeStep', (call) => server.step(offerId, call.body!));

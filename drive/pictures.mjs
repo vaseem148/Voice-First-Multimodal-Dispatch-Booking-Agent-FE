@@ -73,9 +73,26 @@ const README = {
     await save(await phones([offer, booked, await picture(guest)], '#FFF1E4'))
   },
 
+  /** The board while a handful of customers talk, each as far as it says here, and one promise is getting close. */
   async board(save) {
+    for (const [words, ...sentences] of [
+      [EN, 'My sink is leaking in Marina Gate 2, can someone come tomorrow after six?', 'Can I talk to a person first?'],
+      [EN, 'I need a tow truck in Business Bay'],
+      [AR, 'المكيف ما يبرد، أنا في مرسى دبي، أبي أحد يجي باچر الصبح'],
+      [EN, 'There is a blocked drain in our kitchen in Al Barsha'],
+      [EN, 'My car does not start'],
+      [EN, 'My AC is dripping water, I am in Mirdif, please come tomorrow morning'],
+    ]) {
+      const guest = await visit(browser, { size: PHONE, address: words === AR ? '/ar' : '/' })
+      await enter(guest, 'customer', words)
+      for (const sentence of sentences) await say(guest, sentence, words)
+      await wait(2500)
+      await guest.browserContext().close()
+    }
     const desk = await visit(browser, { size: WIDE, ratio: 1.5 })
     await enter(desk, 'administrator')
+    // In a company that was just built it takes some minutes until a promise is at risk.
+    await find(desk, /^At risk, /, { timeout: 20 * 60_000 })
     await wait(5000)
     await save(await picture(desk))
   },

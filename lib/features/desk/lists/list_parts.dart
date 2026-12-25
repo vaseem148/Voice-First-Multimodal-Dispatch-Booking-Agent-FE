@@ -83,8 +83,10 @@ class _ListSearchState extends State<ListSearch> {
                   isDense: true,
                   border: InputBorder.none,
                   contentPadding: const EdgeInsets.symmetric(vertical: 11),
-                  hintText: widget.label,
-                  hintStyle: style.copyWith(color: colors.inkSoft),
+                  // For screen readers the field has this name already, also when there is something in it.
+                  hint: ExcludeSemantics(
+                    child: NHint(widget.label, style: style.copyWith(color: colors.inkSoft)),
+                  ),
                 ),
               ),
             ),

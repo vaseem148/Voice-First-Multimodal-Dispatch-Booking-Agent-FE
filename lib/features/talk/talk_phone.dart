@@ -222,14 +222,17 @@ class _Greeting extends StatelessWidget {
           Padding(
             padding: side,
             // While the customer speaks, their own words are the large ones.
-            child: NSay(
-              greeting.text,
-              style: voice.isListening
-                  ? type.strong.copyWith(color: context.colors.inkSoft)
-                  : isTight
-                  ? type.say
-                  : type.hero,
-              locale: context.localeOf(greeting.language),
+            child: Semantics(
+              header: true,
+              child: NSay(
+                greeting.text,
+                style: voice.isListening
+                    ? type.strong.copyWith(color: context.colors.inkSoft)
+                    : isTight
+                    ? type.say
+                    : type.hero,
+                locale: context.localeOf(greeting.language),
+              ),
             ),
           ),
         if (voice.isListening) ...[
